@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Zot",
-            url: "https://github.com/patriceckhart/zot-swift-bridge/releases/download/0.1.92/Zot.xcframework.zip",
-            checksum: "7b2670d013b6f63cf0f250cd359de545ccad96fb76add71ad7f9374c3af9a533"
+            url: "https://github.com/patriceckhart/zot-swift-bridge/releases/download/0.1.93/Zot.xcframework.zip",
+            checksum: "826ea1063aa58b3093dae3de9f370b83d3272540c0cfd27a18b6801353783b8a"
         )
     ]
 )
