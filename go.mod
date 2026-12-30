@@ -2,7 +2,7 @@ module github.com/patriceckhart/zot-swift/zot-swift-bridge
 
 go 1.25.5
 
-require github.com/patriceckhart/zot v0.5.14
+require github.com/patriceckhart/zot v0.5.15
 
 require (
 	github.com/alecthomas/chroma/v2 v2.23.1 // indirect
